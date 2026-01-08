@@ -1,0 +1,16 @@
+node_modules/
+config.env
+# Node
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+.env.local
+
+# Docker
+.docker/
+
+# OS files
+.DS_Store
+Thumbs.db
